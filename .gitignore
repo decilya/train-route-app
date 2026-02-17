@@ -1,0 +1,415 @@
+# Директории зависимостей
+/vendor/
+/node_modules/
+
+# Файлы конфигурации окружения
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Логи
+/logs/*
+!/logs/.gitkeep
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Кэш Composer
+/composer.lock
+/composer.phar
+/.composer
+
+# IDE и редакторы
+/.idea/
+/.vscode/
+/*.code-workspace
+/*.sublime-*
+/.project
+/.settings/
+/.classpath
+/.buildpath
+/.metadata/
+/.factorypath
+/*.swp
+/*.swo
+/*.swn
+/*.bak
+/*~/
+
+# Системные файлы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker
+/docker/data/
+/docker/mysql/data/
+!/docker/mysql/init.sql
+
+# PHPUnit
+/.phpunit.result.cache
+/phpunit.xml
+/phpunit.xml.*
+!.phpunit.xml.dist
+
+# PHP CodeSniffer
+/phpcs.xml
+/phpcs.xml.*
+!.phpcs.xml.dist
+
+# PHPStan
+/phpstan.neon
+/phpstan.neon.*
+!.phpstan.neon.dist
+
+# PHP-CS-Fixer
+/.php-cs-fixer.cache
+/.php_cs.cache
+
+# Временные файлы
+/tmp/
+/temp/
+/.temp/
+/.tmp/
+
+# Файлы отчетов
+/coverage/
+/reports/
+/test-reports/
+/build/
+/dist/
+
+# Архивы
+*.tar
+*.gz
+*.zip
+*.rar
+*.7z
+
+# Бинарные файлы
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+
+# Файлы, созданные Docker
+/docker-compose.override.yml
+/docker-sync.yml
+
+# Файлы, созданные приложением
+/public/uploads/
+/public/files/
+/storage/
+!/storage/.gitkeep
+
+# Файлы БД (если используете SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Файлы с чувствительными данными
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# Файлы кэша PHP
+/var/cache/
+/cache/
+
+# Файлы сессий
+/var/sessions/
+/sessions/
+
+# Файлы, созданные тестами
+/tests/_output/
+/tests/_support/_generated/
+/tests/_data/*.sql
+!/tests/_data/dump.sql
+
+# Файлы, созданные IDE
+/.phpstorm.meta.php
+/_ide_helper.php
+/.phpstorm.meta.php/
+/_ide_helper_models.php
+
+# Файлы, созданные CI системами
+/.gitlab/
+/.github/
+!.github/workflows/
+
+# Файлы, созданные различными инструментами
+/.phpunit/
+/.php_cs/
+/.php_cs.cache
+/.phpunit.result.cache
+
+# Vagrant
+/.vagrant/
+/Vagrantfile
+
+# Docker Compose файлы для разных окружений
+/docker-compose.override.yml
+/docker-compose.dev.yml
+/docker-compose.prod.yml
+/docker-compose.test.yml
+
+# SSL сертификаты
+/*.crt
+/*.csr
+/*.key
+/ssl/
+!/ssl/.gitkeep
+
+# Файлы, созданные при сборке
+/public/build/
+/public/dist/
+/public/assets/build/
+/public/assets/dist/
+
+# Файлы, созданные npm/yarn
+/package-lock.json
+/yarn.lock
+
+# Файлы, созданные Bower
+/bower_components/
+/.bower-cache/
+/.bower-registry/
+/.bower-tmp/
+
+# Файлы, созданные Grunt
+/.grunt/
+
+# Файлы, созданные Gulp
+/node_modules/
+/gulpfile.js
+/gulpfile.ts
+
+# Файлы, созданные Webpack
+/public/js/*.bundle.js
+/public/css/*.bundle.css
+/public/js/*.chunk.js
+/public/css/*.chunk.css
+
+# Файлы, созданные Babel
+/lib/
+/dist/
+
+# Файлы, созданные TypeScript
+/*.js.map
+/*.d.ts
+
+# Файлы, созданные ESLint
+/.eslintcache
+
+# Файлы, созданные Prettier
+/.prettierrc
+/.prettierrc.*
+!.prettierrc.dist
+
+# Файлы, созданные StyleLint
+/.stylelintrc
+/.stylelintrc.*
+!.stylelintrc.dist
+
+# Файлы, созданные EditorConfig
+/.editorconfig
+!.editorconfig.dist
+
+# Файлы, созданные Docker
+/docker/data/
+/docker/mysql/data/
+/docker/postgres/data/
+/docker/redis/data/
+
+# Файлы, созданные приложением (логи и кэш)
+/var/log/
+/var/cache/
+/var/sessions/
+/var/run/
+
+# Файлы, созданные при тестировании
+/tests/_output/
+/tests/_support/_generated/
+/tests/_data/*.sql
+!/tests/_data/dump.sql
+
+# Файлы, созданные Codeception
+/tests/_output/
+/tests/_support/_generated/
+
+# Файлы, созданные PHPUnit
+/tests/_output/
+/.phpunit.result.cache
+
+# Файлы, созданные PHPStan
+/phpstan.neon
+/phpstan.neon.*
+!.phpstan.neon.dist
+
+# Файлы, созданные PHP-CS-Fixer
+/.php-cs-fixer.cache
+/.php_cs.cache
+
+# Файлы, созданные Psalm
+/psalm.xml
+/psalm.xml.*
+!.psalm.xml.dist
+/psalm-report.json
+
+# Файлы, созданные Infection
+/infection.log
+/infection.json
+/infection.json.*
+!.infection.json.dist
+
+# Файлы, созданные Deployer
+/.dep/
+/deploy.php
+/deploy.yaml
+/deploy.yml
+!.deploy.php.dist
+!.deploy.yaml.dist
+!.deploy.yml.dist
+
+# Файлы, созданные Capistrano
+/config/deploy.rb
+/config/deploy/
+/Capfile
+
+# Файлы, созданные Ansible
+/*.retry
+/ansible/
+/playbooks/
+
+# Файлы, созданные Terraform
+/*.tfstate
+/*.tfstate.*
+/.terraform/
+/terraform.tfvars
+/terraform.tfvars.*
+!.terraform.tfvars.dist
+
+# Файлы, созданные Kubernetes
+/*.kubeconfig
+/.kube/
+
+# Файлы, созданные Helm
+/charts/
+/*.tgz
+/requirements.lock
+
+# Файлы, созданные Vagrant
+/.vagrant/
+/Vagrantfile
+
+# Файлы, созданные Visual Studio Code
+/.vscode/
+/*.code-workspace
+
+# Файлы, созданные PHPStorm
+/.idea/
+/*.iml
+
+# Файлы, созданные Sublime Text
+/*.sublime-*
+/.sublime/
+
+# Файлы, созданные Atom
+/.atom/
+
+# Файлы, созданные NetBeans
+/nbproject/
+/.nb-gradle/
+
+# Файлы, созданные Eclipse
+/.project
+/.settings/
+/.classpath
+/.buildpath
+/.metadata/
+
+# Файлы, созданные Cursor
+/.cursor/
+
+# Файлы, созданные Zed
+/.zed/
+
+# Файлы, созданные Nova
+/.nova/
+
+# Файлы, созданные Brackets
+/.brackets.json
+
+# Файлы, созданные Coda
+/.coda/
+
+# Файлы, созданные TextMate
+/.tm_properties
+
+# Файлы, созданные Vim
+/*.swp
+/*.swo
+/*.swn
+/*.un~
+/.vim/
+/.nvim/
+/.vimrc
+/.nvimrc
+/.gvimrc
+/.exrc
+
+# Файлы, созданные Emacs
+/*~#
+/#*#
+/.#*
+/.emacs.desktop
+/.emacs.desktop.lock
+/.emacs.d/
+/.elisp/
+
+# Файлы, созданные Nano
+/.nano/
+/.nanorc
+
+# Файлы, созданные Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Файлы, созданные macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Файлы, созданные Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
