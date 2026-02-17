@@ -4,6 +4,11 @@
 
 *Главный экран приложения поиска маршрутов поездов*
 
+
+![Результаты поиска](public/img/index-2.jpeg)
+
+*Главный экран приложения поиска маршрутов поездов*
+
 ## Описание
 Web-приложение для поиска маршрутов поездов через SOAP API. Позволяет по номеру поезда, станциям отправления/прибытия и дате получить полный маршрут следования.
 
@@ -15,6 +20,7 @@ Web-приложение для поиска маршрутов поездов �
 - MVC архитектура
 - Сервисный слой 
 - Работа с БД через репозитории (+ этим реализованы принципы SOLID) 
+- Unit тесты
 
 ## Установка
 
@@ -45,3 +51,32 @@ docker-compose exec php composer install
 
 5. Открыть в браузере: http://localhost:8080
    
+Тесты
+
+Установка PHPUnit
+```bash
+docker-compose exec php composer require --dev phpunit/phpunit
+```
+
+Запуск unit тестов
+```bash
+docker-compose exec php composer test:unit
+```
+
+Запуск только теста валидации 
+```bash
+docker-compose exec php vendor/bin/phpunit tests/Unit/Validator/TrainRequestValidatorTest.php
+```
+
+![Unit тест валидации](public/img/test-valid.jpeg)
+
+*Unit тест валидации*
+
+
+![Unit тесты](public/img/test-unut.jpeg)
+
+*Все unit тесты*
+
+
+
+
