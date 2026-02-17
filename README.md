@@ -33,7 +33,7 @@ Web-приложение для поиска маршрутов поездов �
 
 1. Клонировать репозиторий:
 ```bash
-git clone <url-репозитория>
+git clone https://github.com/decilya/train-route-app.git
 cd train-route-app
 ```
 
