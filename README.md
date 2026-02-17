@@ -50,8 +50,8 @@ docker-compose exec php composer install
 ```
 
 5. Открыть в браузере: http://localhost:8080
-   
-Тесты
+
+## Тесты
 
 Установка PHPUnit
 ```bash
